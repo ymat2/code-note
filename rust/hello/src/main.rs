@@ -1,9 +1,6 @@
-fn main() {
-    let i: i32 = 4;
-    println!("{}", twice(i));
-}
+mod utils;
 
-fn twice(x: i32) -> i32 {
-    let x2: i32 = x * 2;
-    return x2;
+fn main() {
+  let n = 50000;
+  println!("{}", utils::count_prime_number(n));
 }
